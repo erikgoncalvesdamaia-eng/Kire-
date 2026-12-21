@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796652916248,
+      "tag": "0000_kire_connect_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796654452604,
+      "tag": "0001_access_roles",
+      "breakpoints": true
+    }
+  ]
+}
